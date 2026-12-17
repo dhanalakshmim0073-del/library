@@ -1,0 +1,6 @@
+{
+  "name": "Library Fines Policy Checker",
+  "description": "Propositional logic-based library fine evaluation, dynamic truth table generator, configurable fine calculator, and audit dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
